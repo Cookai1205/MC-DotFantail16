@@ -69,7 +69,7 @@ def archives_equal(path1, path2):
 
 
 def update_archive(archive_path, files):
-    replacement_names = {path.name for path in files}
+    # All HEX files in the archive are rebuilt from the TXT list.
 
     file_descriptor, temporary_name = tempfile.mkstemp(
         prefix=f".{archive_path.name}.",
@@ -86,7 +86,7 @@ def update_archive(archive_path, files):
                     output.comment = existing.comment
 
                     for entry in existing.infolist():
-                        if entry.filename not in replacement_names:
+                        if Path(entry.filename).suffix.lower() != ".hex":
                             output.writestr(entry, existing.read(entry))
 
             for source_path in files:
