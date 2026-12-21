@@ -4,6 +4,6 @@
     "min_format": 15,
     "max_format": [104, 0],
     "supported_formats": {"min_inclusive": 15, "max_inclusive": 104},
-    "description": "點陣扇尾體16／ﾄﾞｯﾄﾌｧﾝﾃｰﾙ16\nv1.3.2"
+    "description": "點陣扇尾體16／ﾄﾞｯﾄﾌｧﾝﾃｰﾙ16\nv1.4"
   }
 }
